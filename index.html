@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>テクノロジーイノベーション株式会社 - 未来を創造する</title>
+    <title>Neuro AI - 次世代AIで世界を変革する</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +16,13 @@
             <div class="logo">
                 <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect width="40" height="40" rx="8" fill="url(#gradient)"/>
-                    <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="20" cy="14" r="3" fill="white"/>
+                    <circle cx="12" cy="26" r="2.5" fill="white"/>
+                    <circle cx="20" cy="26" r="2.5" fill="white"/>
+                    <circle cx="28" cy="26" r="2.5" fill="white"/>
+                    <line x1="20" y1="17" x2="12" y2="23.5" stroke="white" stroke-width="2"/>
+                    <line x1="20" y1="17" x2="20" y2="23.5" stroke="white" stroke-width="2"/>
+                    <line x1="20" y1="17" x2="28" y2="23.5" stroke="white" stroke-width="2"/>
                     <defs>
                         <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40">
                             <stop offset="0%" stop-color="#667eea"/>
@@ -24,7 +30,7 @@
                         </linearGradient>
                     </defs>
                 </svg>
-                <span class="logo-text">TechInnovation</span>
+                <span class="logo-text">Neuro AI</span>
             </div>
             <button class="mobile-menu-toggle" id="mobileMenuToggle">
                 <span></span>
@@ -33,10 +39,10 @@
             </button>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home" class="nav-link">ホーム</a></li>
-                <li><a href="#services" class="nav-link">サービス</a></li>
-                <li><a href="#about" class="nav-link">会社概要</a></li>
-                <li><a href="#team" class="nav-link">チーム</a></li>
-                <li><a href="#contact" class="nav-link cta-button">お問い合わせ</a></li>
+                <li><a href="#services" class="nav-link">AIソリューション</a></li>
+                <li><a href="#about" class="nav-link">私たちについて</a></li>
+                <li><a href="#team" class="nav-link">研究チーム</a></li>
+                <li><a href="#contact" class="nav-link cta-button">デモを予約</a></li>
             </ul>
         </div>
     </nav>
@@ -53,28 +59,28 @@
         </div>
         <div class="container hero-content">
             <h1 class="hero-title fade-in">
-                未来を創造する<br>
-                <span class="gradient-text">テクノロジー</span>
+                次世代AIで<br>
+                <span class="gradient-text">世界を変革する</span>
             </h1>
             <p class="hero-subtitle fade-in delay-1">
-                最先端のテクノロジーで、ビジネスの可能性を最大限に引き出します
+                大規模言語モデルと先進的な機械学習技術で、ビジネスに革命を起こします
             </p>
             <div class="hero-buttons fade-in delay-2">
-                <a href="#contact" class="btn btn-primary">無料相談</a>
-                <a href="#services" class="btn btn-secondary">サービスを見る</a>
+                <a href="#contact" class="btn btn-primary">デモを予約</a>
+                <a href="#services" class="btn btn-secondary">ソリューションを見る</a>
             </div>
             <div class="hero-stats fade-in delay-3">
                 <div class="stat-item">
-                    <span class="stat-number" data-target="500">0</span>
-                    <span class="stat-label">導入企業</span>
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-label">M+ APIコール/月</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number" data-target="98">0</span>
-                    <span class="stat-label">顧客満足度</span>
+                    <span class="stat-number" data-target="99">0</span>
+                    <span class="stat-label">.9% 精度</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number" data-target="15">0</span>
-                    <span class="stat-label">年の実績</span>
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">+ AIモデル</span>
                 </div>
             </div>
         </div>
@@ -87,8 +93,8 @@
     <section class="services" id="services">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">私たちのサービス</h2>
-                <p class="section-subtitle">革新的なソリューションで、お客様のビジネスを加速させます</p>
+                <h2 class="section-title">AIソリューション</h2>
+                <p class="section-subtitle">最先端のAI技術で、あらゆる業界の課題を解決します</p>
             </div>
             <div class="services-grid">
                 <div class="service-card">
@@ -99,8 +105,8 @@
                             <line x1="12" y1="22.08" x2="12" y2="12"/>
                         </svg>
                     </div>
-                    <h3 class="service-title">AI・機械学習</h3>
-                    <p class="service-description">最新のAI技術を活用し、ビジネスプロセスを自動化・最適化します。データから価値を引き出し、競争優位性を確立します。</p>
+                    <h3 class="service-title">大規模言語モデル (LLM)</h3>
+                    <p class="service-description">GPT-4、Claude、Gemini等の最先端LLMを活用した自然言語処理システムを構築。チャットボット、文書生成、要約などを実現します。</p>
                     <a href="#" class="service-link">詳しく見る →</a>
                 </div>
                 <div class="service-card">
@@ -111,41 +117,43 @@
                             <line x1="12" y1="17" x2="12" y2="21"/>
                         </svg>
                     </div>
-                    <h3 class="service-title">Webアプリケーション開発</h3>
-                    <p class="service-description">ユーザー体験を重視した、スケーラブルで高性能なWebアプリケーションを開発します。</p>
+                    <h3 class="service-title">RAG & ベクトル検索</h3>
+                    <p class="service-description">Retrieval-Augmented Generation技術で、企業データを活用したインテリジェントな検索・質問応答システムを提供します。</p>
                     <a href="#" class="service-link">詳しく見る →</a>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
                         </svg>
                     </div>
-                    <h3 class="service-title">クラウド & セキュリティ</h3>
-                    <p class="service-description">堅牢なクラウドインフラストラクチャと最高レベルのセキュリティで、ビジネスデータを保護します。</p>
+                    <h3 class="service-title">コンピュータビジョン</h3>
+                    <p class="service-description">画像認識、物体検出、顔認証、OCRなど高度な視覚AI技術で、業務の自動化と効率化を実現します。</p>
                     <a href="#" class="service-link">詳しく見る →</a>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
-                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                            <path d="M12 2v20M2 12h20"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
                         </svg>
                     </div>
-                    <h3 class="service-title">モバイルアプリ開発</h3>
-                    <p class="service-description">iOS・Android対応のネイティブアプリケーションで、モバイルファーストの体験を提供します。</p>
+                    <h3 class="service-title">MLOps & モデル運用</h3>
+                    <p class="service-description">機械学習モデルのデプロイ、監視、更新を自動化。スケーラブルで信頼性の高いAIシステムを構築します。</p>
                     <a href="#" class="service-link">詳しく見る →</a>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <line x1="12" y1="1" x2="12" y2="23"/>
-                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            <line x1="9" y1="10" x2="15" y2="10"/>
+                            <line x1="12" y1="7" x2="12" y2="13"/>
                         </svg>
                     </div>
-                    <h3 class="service-title">DXコンサルティング</h3>
-                    <p class="service-description">デジタルトランスフォーメーションを成功に導く、戦略的なコンサルティングサービスを提供します。</p>
+                    <h3 class="service-title">対話型AI & エージェント</h3>
+                    <p class="service-description">カスタマーサポート、営業支援、社内ヘルプデスク向けのインテリジェントな対話型AIエージェントを開発します。</p>
                     <a href="#" class="service-link">詳しく見る →</a>
                 </div>
                 <div class="service-card">
@@ -154,8 +162,8 @@
                             <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
                         </svg>
                     </div>
-                    <h3 class="service-title">データ分析 & BI</h3>
-                    <p class="service-description">ビッグデータを活用した高度な分析で、データドリブンな意思決定を支援します。</p>
+                    <h3 class="service-title">予測分析 & 異常検知</h3>
+                    <p class="service-description">時系列データ分析、需要予測、異常検知システムで、ビジネスリスクを最小化し、機会を最大化します。</p>
                     <a href="#" class="service-link">詳しく見る →</a>
                 </div>
             </div>
@@ -167,28 +175,28 @@
         <div class="container">
             <div class="about-content">
                 <div class="about-text">
-                    <h2 class="section-title">会社概要</h2>
+                    <h2 class="section-title">私たちについて</h2>
                     <p class="about-description">
-                        私たちテクノロジーイノベーション株式会社は、2009年の創業以来、最先端のテクノロジーソリューションを提供し続けてきました。
+                        Neuro AIは、2022年にシリコンバレーで創業したAIスタートアップです。世界トップクラスのAI研究者とエンジニアが集結し、次世代の人工知能技術を開発しています。
                     </p>
                     <p class="about-description">
-                        お客様のビジネス課題を深く理解し、AI、クラウド、モバイルなどの最新技術を駆使して、真に価値のあるソリューションを提供することが私たちの使命です。
+                        私たちのミッションは、最先端のAI技術を実用化し、あらゆる企業が簡単にAIの力を活用できる世界を実現することです。大規模言語モデル、コンピュータビジョン、強化学習など、多様なAI技術を駆使して、ビジネスに革命を起こします。
                     </p>
                     <div class="about-values">
                         <div class="value-item">
-                            <div class="value-icon">🎯</div>
-                            <h4>革新性</h4>
-                            <p>常に最新技術を追求</p>
+                            <div class="value-icon">🧠</div>
+                            <h4>研究主導</h4>
+                            <p>最新のAI研究を実装</p>
                         </div>
                         <div class="value-item">
-                            <div class="value-icon">🤝</div>
-                            <h4>信頼性</h4>
-                            <p>確実な成果をお約束</p>
+                            <div class="value-icon">🚀</div>
+                            <h4>高速デプロイ</h4>
+                            <p>数週間でプロダクション化</p>
                         </div>
                         <div class="value-item">
-                            <div class="value-icon">⚡</div>
-                            <h4>スピード</h4>
-                            <p>迅速な対応と実装</p>
+                            <div class="value-icon">🔒</div>
+                            <h4>セキュアAI</h4>
+                            <p>エンタープライズグレード</p>
                         </div>
                     </div>
                 </div>
@@ -215,8 +223,8 @@
     <section class="team" id="team">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">経営チーム</h2>
-                <p class="section-subtitle">豊富な経験と専門知識を持つプロフェッショナル集団</p>
+                <h2 class="section-title">研究チーム</h2>
+                <p class="section-subtitle">世界トップクラスのAI研究者とエンジニアリングリーダー</p>
             </div>
             <div class="team-grid">
                 <div class="team-member">
@@ -229,9 +237,9 @@
                             </svg>
                         </div>
                     </div>
-                    <h3 class="member-name">田中 太郎</h3>
-                    <p class="member-role">代表取締役 CEO</p>
-                    <p class="member-bio">20年以上のIT業界経験を持ち、多数のプロジェクトを成功に導いてきました。</p>
+                    <h3 class="member-name">Dr. Alex Chen</h3>
+                    <p class="member-role">CEO & Founder</p>
+                    <p class="member-bio">Stanford AI Lab出身。NeurIPS、ICML等で論文多数発表。元Google Brain研究員。</p>
                 </div>
                 <div class="team-member">
                     <div class="member-avatar">
@@ -243,9 +251,9 @@
                             </svg>
                         </div>
                     </div>
-                    <h3 class="member-name">佐藤 花子</h3>
-                    <p class="member-role">CTO</p>
-                    <p class="member-bio">AI・機械学習のエキスパート。多数の技術革新をリードしています。</p>
+                    <h3 class="member-name">Dr. Sarah Kim</h3>
+                    <p class="member-role">Chief AI Scientist</p>
+                    <p class="member-bio">MIT Ph.D.。LLMとTransformerアーキテクチャの第一人者。元OpenAI研究員。</p>
                 </div>
                 <div class="team-member">
                     <div class="member-avatar">
@@ -257,9 +265,9 @@
                             </svg>
                         </div>
                     </div>
-                    <h3 class="member-name">鈴木 次郎</h3>
-                    <p class="member-role">CMO</p>
-                    <p class="member-bio">デジタルマーケティングのスペシャリスト。ブランド戦略を統括。</p>
+                    <h3 class="member-name">Raj Patel</h3>
+                    <p class="member-role">VP of Engineering</p>
+                    <p class="member-bio">15年のMLOps経験。元Meta、Netflix。大規模AIシステムのスケーリング専門家。</p>
                 </div>
             </div>
         </div>
@@ -269,8 +277,8 @@
     <section class="contact" id="contact">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">お問い合わせ</h2>
-                <p class="section-subtitle">お気軽にご相談ください。専門スタッフが丁寧に対応いたします。</p>
+                <h2 class="section-title">デモを予約</h2>
+                <p class="section-subtitle">AIソリューションの実際のデモをご覧ください。専門チームが最適なプランをご提案します。</p>
             </div>
             <div class="contact-content">
                 <form class="contact-form" id="contactForm">
@@ -297,21 +305,21 @@
                         <div class="info-icon">📍</div>
                         <div>
                             <h4>本社所在地</h4>
-                            <p>〒100-0001<br>東京都千代田区千代田1-1-1<br>テクノロジービル 10F</p>
+                            <p>〒150-0001<br>東京都渋谷区神宮前6-23-4<br>AI Innovation Hub 5F</p>
                         </div>
                     </div>
                     <div class="info-item">
-                        <div class="info-icon">📞</div>
+                        <div class="info-icon">💬</div>
                         <div>
-                            <h4>電話番号</h4>
-                            <p>03-1234-5678<br>受付時間: 平日 9:00-18:00</p>
+                            <h4>Slack Connect</h4>
+                            <p>リアルタイムサポート<br>平日 9:00-21:00 対応</p>
                         </div>
                     </div>
                     <div class="info-item">
                         <div class="info-icon">✉️</div>
                         <div>
                             <h4>メールアドレス</h4>
-                            <p>info@techinnovation.co.jp</p>
+                            <p>hello@neuro-ai.co<br>demo@neuro-ai.co</p>
                         </div>
                     </div>
                 </div>
@@ -327,7 +335,13 @@
                     <div class="footer-logo">
                         <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect width="40" height="40" rx="8" fill="url(#gradient2)"/>
-                            <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="20" cy="14" r="3" fill="white"/>
+                            <circle cx="12" cy="26" r="2.5" fill="white"/>
+                            <circle cx="20" cy="26" r="2.5" fill="white"/>
+                            <circle cx="28" cy="26" r="2.5" fill="white"/>
+                            <line x1="20" y1="17" x2="12" y2="23.5" stroke="white" stroke-width="2"/>
+                            <line x1="20" y1="17" x2="20" y2="23.5" stroke="white" stroke-width="2"/>
+                            <line x1="20" y1="17" x2="28" y2="23.5" stroke="white" stroke-width="2"/>
                             <defs>
                                 <linearGradient id="gradient2" x1="0" y1="0" x2="40" y2="40">
                                     <stop offset="0%" stop-color="#667eea"/>
@@ -335,40 +349,40 @@
                                 </linearGradient>
                             </defs>
                         </svg>
-                        <span class="logo-text">TechInnovation</span>
+                        <span class="logo-text">Neuro AI</span>
                     </div>
-                    <p class="footer-description">テクノロジーで未来を創造する</p>
+                    <p class="footer-description">次世代AIで世界を変革</p>
                 </div>
                 <div class="footer-section">
-                    <h4>サービス</h4>
+                    <h4>AIソリューション</h4>
                     <ul>
-                        <li><a href="#">AI・機械学習</a></li>
-                        <li><a href="#">Web開発</a></li>
-                        <li><a href="#">モバイルアプリ</a></li>
-                        <li><a href="#">クラウド</a></li>
+                        <li><a href="#">LLM開発</a></li>
+                        <li><a href="#">RAG & ベクトル検索</a></li>
+                        <li><a href="#">コンピュータビジョン</a></li>
+                        <li><a href="#">MLOps</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>会社情報</h4>
+                    <h4>企業情報</h4>
                     <ul>
-                        <li><a href="#">会社概要</a></li>
+                        <li><a href="#">私たちについて</a></li>
+                        <li><a href="#">研究論文</a></li>
                         <li><a href="#">採用情報</a></li>
-                        <li><a href="#">ニュース</a></li>
-                        <li><a href="#">お問い合わせ</a></li>
+                        <li><a href="#">ブログ</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>フォローする</h4>
                     <div class="social-links">
-                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">X (Twitter)</a>
                         <a href="#" class="social-link">LinkedIn</a>
                         <a href="#" class="social-link">GitHub</a>
-                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Discord</a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 テクノロジーイノベーション株式会社. All rights reserved.</p>
+                <p>&copy; 2024 Neuro AI, Inc. All rights reserved. | Made with 🧠 in Tokyo & San Francisco</p>
             </div>
         </div>
     </footer>

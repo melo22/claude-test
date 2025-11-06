@@ -319,4 +319,5 @@ window.addEventListener('resize', () => {
     }, 250);
 });
 
-console.log('🚀 TechInnovation Website Loaded Successfully!');
+console.log('🧠 Neuro AI - Powered by Next-Gen Artificial Intelligence');
+console.log('💡 Interested in joining our team? Check out: https://neuro-ai.co/careers');
