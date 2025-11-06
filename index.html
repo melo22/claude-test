@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>テクノロジーイノベーション株式会社 - 未来を創造する</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ナビゲーション -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="8" fill="url(#gradient)"/>
+                    <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#667eea"/>
+                            <stop offset="100%" stop-color="#764ba2"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">TechInnovation</span>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">ホーム</a></li>
+                <li><a href="#services" class="nav-link">サービス</a></li>
+                <li><a href="#about" class="nav-link">会社概要</a></li>
+                <li><a href="#team" class="nav-link">チーム</a></li>
+                <li><a href="#contact" class="nav-link cta-button">お問い合わせ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="animated-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title fade-in">
+                未来を創造する<br>
+                <span class="gradient-text">テクノロジー</span>
+            </h1>
+            <p class="hero-subtitle fade-in delay-1">
+                最先端のテクノロジーで、ビジネスの可能性を最大限に引き出します
+            </p>
+            <div class="hero-buttons fade-in delay-2">
+                <a href="#contact" class="btn btn-primary">無料相談</a>
+                <a href="#services" class="btn btn-secondary">サービスを見る</a>
+            </div>
+            <div class="hero-stats fade-in delay-3">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">導入企業</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="98">0</span>
+                    <span class="stat-label">顧客満足度</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">年の実績</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- サービスセクション -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">私たちのサービス</h2>
+                <p class="section-subtitle">革新的なソリューションで、お客様のビジネスを加速させます</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">AI・機械学習</h3>
+                    <p class="service-description">最新のAI技術を活用し、ビジネスプロセスを自動化・最適化します。データから価値を引き出し、競争優位性を確立します。</p>
+                    <a href="#" class="service-link">詳しく見る →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Webアプリケーション開発</h3>
+                    <p class="service-description">ユーザー体験を重視した、スケーラブルで高性能なWebアプリケーションを開発します。</p>
+                    <a href="#" class="service-link">詳しく見る →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">クラウド & セキュリティ</h3>
+                    <p class="service-description">堅牢なクラウドインフラストラクチャと最高レベルのセキュリティで、ビジネスデータを保護します。</p>
+                    <a href="#" class="service-link">詳しく見る →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">モバイルアプリ開発</h3>
+                    <p class="service-description">iOS・Android対応のネイティブアプリケーションで、モバイルファーストの体験を提供します。</p>
+                    <a href="#" class="service-link">詳しく見る →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"/>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">DXコンサルティング</h3>
+                    <p class="service-description">デジタルトランスフォーメーションを成功に導く、戦略的なコンサルティングサービスを提供します。</p>
+                    <a href="#" class="service-link">詳しく見る →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">データ分析 & BI</h3>
+                    <p class="service-description">ビッグデータを活用した高度な分析で、データドリブンな意思決定を支援します。</p>
+                    <a href="#" class="service-link">詳しく見る →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 会社概要セクション -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">会社概要</h2>
+                    <p class="about-description">
+                        私たちテクノロジーイノベーション株式会社は、2009年の創業以来、最先端のテクノロジーソリューションを提供し続けてきました。
+                    </p>
+                    <p class="about-description">
+                        お客様のビジネス課題を深く理解し、AI、クラウド、モバイルなどの最新技術を駆使して、真に価値のあるソリューションを提供することが私たちの使命です。
+                    </p>
+                    <div class="about-values">
+                        <div class="value-item">
+                            <div class="value-icon">🎯</div>
+                            <h4>革新性</h4>
+                            <p>常に最新技術を追求</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">🤝</div>
+                            <h4>信頼性</h4>
+                            <p>確実な成果をお約束</p>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">⚡</div>
+                            <h4>スピード</h4>
+                            <p>迅速な対応と実装</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg width="100%" height="100%" viewBox="0 0 400 400">
+                            <defs>
+                                <linearGradient id="aboutGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="200" r="150" fill="url(#aboutGradient)" opacity="0.1"/>
+                            <circle cx="200" cy="200" r="100" fill="url(#aboutGradient)" opacity="0.2"/>
+                            <circle cx="200" cy="200" r="50" fill="url(#aboutGradient)" opacity="0.3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- チームセクション -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">経営チーム</h2>
+                <p class="section-subtitle">豊富な経験と専門知識を持つプロフェッショナル集団</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="avatar-placeholder">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <circle cx="100" cy="100" r="100" fill="#667eea"/>
+                                <circle cx="100" cy="70" r="30" fill="white"/>
+                                <circle cx="100" cy="150" r="50" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="member-name">田中 太郎</h3>
+                    <p class="member-role">代表取締役 CEO</p>
+                    <p class="member-bio">20年以上のIT業界経験を持ち、多数のプロジェクトを成功に導いてきました。</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="avatar-placeholder">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <circle cx="100" cy="100" r="100" fill="#764ba2"/>
+                                <circle cx="100" cy="70" r="30" fill="white"/>
+                                <circle cx="100" cy="150" r="50" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="member-name">佐藤 花子</h3>
+                    <p class="member-role">CTO</p>
+                    <p class="member-bio">AI・機械学習のエキスパート。多数の技術革新をリードしています。</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="avatar-placeholder">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200">
+                                <circle cx="100" cy="100" r="100" fill="#f093fb"/>
+                                <circle cx="100" cy="70" r="30" fill="white"/>
+                                <circle cx="100" cy="150" r="50" fill="white"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="member-name">鈴木 次郎</h3>
+                    <p class="member-role">CMO</p>
+                    <p class="member-bio">デジタルマーケティングのスペシャリスト。ブランド戦略を統括。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">お問い合わせ</h2>
+                <p class="section-subtitle">お気軽にご相談ください。専門スタッフが丁寧に対応いたします。</p>
+            </div>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">お名前</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">会社名</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">お問い合わせ内容</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">送信する</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4>本社所在地</h4>
+                            <p>〒100-0001<br>東京都千代田区千代田1-1-1<br>テクノロジービル 10F</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div>
+                            <h4>電話番号</h4>
+                            <p>03-1234-5678<br>受付時間: 平日 9:00-18:00</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div>
+                            <h4>メールアドレス</h4>
+                            <p>info@techinnovation.co.jp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="url(#gradient2)"/>
+                            <path d="M12 20L18 26L28 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="gradient2" x1="0" y1="0" x2="40" y2="40">
+                                    <stop offset="0%" stop-color="#667eea"/>
+                                    <stop offset="100%" stop-color="#764ba2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="logo-text">TechInnovation</span>
+                    </div>
+                    <p class="footer-description">テクノロジーで未来を創造する</p>
+                </div>
+                <div class="footer-section">
+                    <h4>サービス</h4>
+                    <ul>
+                        <li><a href="#">AI・機械学習</a></li>
+                        <li><a href="#">Web開発</a></li>
+                        <li><a href="#">モバイルアプリ</a></li>
+                        <li><a href="#">クラウド</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>会社情報</h4>
+                    <ul>
+                        <li><a href="#">会社概要</a></li>
+                        <li><a href="#">採用情報</a></li>
+                        <li><a href="#">ニュース</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>フォローする</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 テクノロジーイノベーション株式会社. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
